@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-https://90s-geek.github.io/
-
 # About me
 
 * 👨‍🎓 I’m currently working on projects for Web Page Development II
